@@ -1,1 +1,1 @@
-Welcome to the CalculatorReturnValue wiki!
+Update 1: Fixed the incorrect calculations
